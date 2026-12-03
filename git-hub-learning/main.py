@@ -6,4 +6,5 @@ file_path = Path(__file__).parent / 'sample.txt'
 with open(file_path) as file:
     content = file.read()
 
-print(content)
+content_capitalised = content.upper()
+print(content_capitalised)
